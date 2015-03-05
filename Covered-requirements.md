@@ -2,30 +2,40 @@
 
 Järgnevalt on ära toodud nimekiri võtetest, mida me kasutanud oleme ja kus ning kuidas neid täpsemalt kasutasime.
 
-Kui võte on bold, siis see on implementeeritud, kui pole, siis veel mitte.
-
 #Võtted
 
 ###Andmete salvestamine andmebaasi
+Pole veel tehtud/dokumenteeritud
 
 ###Andmebaasi andmete esitamine (sh. JOIN lause)
+Pole veel tehtud/dokumenteeritud
 
 ###Agregeeritud andmete esitamine
+Pole veel tehtud/dokumenteeritud
 
 ###Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+Pole veel tehtud/dokumenteeritud
 
 ###Andmete surumine
+Pole veel tehtud/dokumenteeritud
 
 ###Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...)
+Pole veel tehtud/dokumenteeritud
 
 ###AJAX kasutamine
+Pole veel tehtud/dokumenteeritud
 
 ###Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+Pole veel tehtud/dokumenteeritud
 
 ###Päringute arvu ja mahu piiramine
+Pole veel tehtud/dokumenteeritud
 
 ###AJAX viited (bookmarks)
+Pole veel tehtud/dokumenteeritud
 
 ###Meldimisejärel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+Pole veel tehtud/dokumenteeritud
 
 ###Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+Pole veel tehtud/dokumenteeritud
