@@ -22,7 +22,7 @@ https://github.com/AndreasGP/valimised/blob/master/valimised/js/DateController.j
 Pole veel tehtud/dokumenteeritud
 
 ###Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...)
-Pole veel tehtud/dokumenteeritud
+Hetkel oleme implementeerinud Facebooki kaudu sisselogimise. Selle kasutamiseks tuleb valida nurgast 'Sisene portaali' ja seejärel anda Facebookile luba antud rakendust kasutada. Pärast edukat sisselogimist peaks 'Sisene portaali' asenduma kasutaja nimega. Meil on hetkel mingi probleem, millest me pole veel lahti saanud - vahepeal leht ei reageeri sisselogimisele ja kasutaja jääb väljalogituks. Selle lahendame täpsemalt järgmiseks korraks, üldiselt on võimalik sisse logida ning väljalogimine töötab korrektselt. **Kui sisselogimine ei tööta ning navbaril on jätkuvalt 'Sisene portaali', proovige minna mõnele teisele lehele ja sealt sisse logida. Maksimaalselt kolmanda katsega töötab. :P** Üritame selle vea kiirelt parandada.
 
 ###AJAX kasutamine
 Pole veel tehtud/dokumenteeritud
