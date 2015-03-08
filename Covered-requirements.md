@@ -18,7 +18,7 @@ Pole veel tehtud/dokumenteeritud
 Enda poolt kirjutatud javascripti kasutame kandideerimisleheküljel sünnikuupäeva valikuks(lehekülje vaatamiseks peate olema Facebookiga sisenenud). Vastavalt aastale ja kuule määratakse, mitmenda kuu päeva kasutaja enda sünnipäevaks määrata saab(kontrollitakse ka liigaasta tingimusi). Vastava javascripti asukoht:
 https://github.com/AndreasGP/valimised/blob/master/valimised/js/DateController.js
 
-###Andmete surumine
+_###Andmete surumine_
 Pole veel tehtud/dokumenteeritud
 
 ###Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...)
@@ -27,16 +27,16 @@ Hetkel oleme implementeerinud Facebooki kaudu sisselogimise. Selle kasutamiseks 
 ###AJAX kasutamine
 Hetkel kasutame AJAXit kahes kohas. Neist üks on kandidaatide lehel tabeli populeerimine, mis käib taustal kasutades angulari controllerit https://github.com/AndreasGP/valimised/blob/master/valimised/js/CandidatesCtrl.js, mis teeb seal defineeritud URLile päringu, mis tagastab andmebaasist võetud andmed JSON formaadis. Vastav funktsioon on realiseeritud failis https://github.com/AndreasGP/valimised/blob/master/valimised/application/controllers/candidates_controller.php funktsioonis 'get'.
 
-###Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+_###Võrguühenduseta kasutatav vähemalt osa funktsionaalsust_
 Pole veel tehtud/dokumenteeritud
 
-###Päringute arvu ja mahu piiramine
+_###Päringute arvu ja mahu piiramine_
 Pole veel tehtud/dokumenteeritud
 
-###AJAX viited (bookmarks)
+_###AJAX viited (bookmarks)_
 Pole veel tehtud/dokumenteeritud
 
-###Meldimisejärel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+_###Meldimisejärel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)_
 Pole veel tehtud/dokumenteeritud
 
 ###Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
