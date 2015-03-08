@@ -15,7 +15,8 @@ https://github.com/AndreasGP/valimised/blob/master/valimised/application/librari
 Pole veel tehtud/dokumenteeritud
 
 ###Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
-Pole veel tehtud/dokumenteeritud
+Enda poolt kirjutatud javascripti kasutame kandideerimisleheküljel sünnikuupäeva valikuks(lehekülje vaatamiseks peate olema Facebookiga sisenenud). Vastavalt aastale ja kuule määratakse, mitmenda kuu päeva kasutaja enda sünnipäevaks määrata saab(kontrollitakse ka liigaasta tingimusi). Vastava javascripti asukoht:
+https://github.com/AndreasGP/valimised/blob/master/valimised/js/DateController.js
 
 ###Andmete surumine
 Pole veel tehtud/dokumenteeritud
