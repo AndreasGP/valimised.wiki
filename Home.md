@@ -1,5 +1,9 @@
 # Welcome to the valimised wiki!
 
+Gradeable functionality details can be found on 'Covered requirements' page.
+
+Explanation of CSS/XHTML validity issues can be found on 'Validity' page.
+
 ### Used techonologies:
 
 CodeIgniter PHP Framework for back end,
@@ -18,5 +22,3 @@ Marko - front and back end development
 We work separately whenever we have time and communicate via Skype.
 
 Tasks can be found in the issues section of the repository.
-
-Gradeable functionality details can be found on 'Covered requirements' page.
