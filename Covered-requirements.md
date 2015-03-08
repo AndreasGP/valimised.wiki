@@ -27,16 +27,16 @@ Hetkel oleme implementeerinud Facebooki kaudu sisselogimise. Selle kasutamiseks 
 ###AJAX kasutamine
 Hetkel kasutame AJAXit kahes kohas. Neist üks on kandidaatide lehel tabeli populeerimine, mis käib taustal kasutades angulari controllerit https://github.com/AndreasGP/valimised/blob/master/valimised/js/CandidatesCtrl.js, mis teeb seal defineeritud URLile päringu, mis tagastab andmebaasist võetud andmed JSON formaadis. Vastav funktsioon on realiseeritud failis https://github.com/AndreasGP/valimised/blob/master/valimised/application/controllers/candidates_controller.php funktsioonis 'get'.
 
-_###Võrguühenduseta kasutatav vähemalt osa funktsionaalsust_
+###_Võrguühenduseta kasutatav vähemalt osa funktsionaalsust_
 Pole veel tehtud/dokumenteeritud
 
-_###Päringute arvu ja mahu piiramine_
+###_Päringute arvu ja mahu piiramine_
 Pole veel tehtud/dokumenteeritud
 
-_###AJAX viited (bookmarks)_
+###_AJAX viited (bookmarks)_
 Pole veel tehtud/dokumenteeritud
 
-_###Meldimisejärel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)_
+###_Meldimisejärel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)_
 Pole veel tehtud/dokumenteeritud
 
 ###Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
