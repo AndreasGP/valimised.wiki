@@ -15,6 +15,7 @@ Kristjan - db management, db data generation, general testing, back end developm
 
 Marko - front and back end development
 
-Andreas allocates tasks and everyone contributes as much as needed.
-We work separately and communicate in Skype.
+We work separately whenever we have time and communicate via Skype.
+
+Tasks can be found in the issues section of the repository.
 
