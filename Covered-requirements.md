@@ -40,4 +40,4 @@ Pole veel tehtud/dokumenteeritud
 Pole veel tehtud/dokumenteeritud
 
 ###Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
-Kandideerimise lehekülg on nähtav ainult sisselogitud kasutajatele. Minnes sinna sisselogimata, antakse vastav veateade, sisselogitult on aga kandideerimine võimalik.
+Kandideerimise lehekülg on nähtav ainult sisselogitud kasutajatele. Minnes sinna sisselogimata, antakse vastav veateade, sisselogitult on aga kandideerimine võimalik: http://morsakabi.planet.ee/valimised/kandideerimine
