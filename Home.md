@@ -6,7 +6,7 @@ CodeIgniter PHP Framework for back end,
 
 MariaSQL 10 for the database,
 
-front end written in a mix with PHP, XHTML, js + AngularJS, jQuery and bootstrap.
+front end written using PHP, XHTML, js including AngularJS, jQuery and Twitter Bootstrap for responsive design.
 
 ### Team:
 Andreas - project lead, back end development, front end design, db management.
