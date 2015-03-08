@@ -25,7 +25,7 @@ Pole veel tehtud/dokumenteeritud
 Hetkel oleme implementeerinud Facebooki kaudu sisselogimise. Selle kasutamiseks tuleb valida nurgast 'Sisene portaali' ja seejärel anda Facebookile luba antud rakendust kasutada. Pärast edukat sisselogimist peaks 'Sisene portaali' asenduma kasutaja nimega. Meil on hetkel mingi probleem, millest me pole veel lahti saanud - vahepeal leht ei reageeri sisselogimisele ja kasutaja jääb väljalogituks. Selle lahendame täpsemalt järgmiseks korraks, üldiselt on võimalik sisse logida ning väljalogimine töötab korrektselt. **Kui sisselogimine ei tööta ning navbaril on jätkuvalt 'Sisene portaali', proovige minna mõnele teisele lehele ja sealt sisse logida. Maksimaalselt kolmanda katsega töötab. :P** Üritame selle vea kiirelt parandada.
 
 ###AJAX kasutamine
-Pole veel tehtud/dokumenteeritud
+Hetkel kasutame AJAXit kahes kohas. Neist üks on kandidaatide lehel tabeli populeerimine, mis käib taustal kasutades angulari controllerit https://github.com/AndreasGP/valimised/blob/master/valimised/js/CandidatesCtrl.js, mis teeb seal defineeritud URLile päringu, mis tagastab andmebaasist võetud andmed JSON formaadis. Vastav funktsioon on realiseeritud failis https://github.com/AndreasGP/valimised/blob/master/valimised/application/controllers/candidates_controller.php funktsioonis 'get'.
 
 ###Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 Pole veel tehtud/dokumenteeritud
