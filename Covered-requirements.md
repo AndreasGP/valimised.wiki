@@ -18,7 +18,7 @@ Pole veel tehtud/dokumenteeritud
 Enda poolt kirjutatud javascripti kasutame kandideerimisleheküljel sünnikuupäeva valikuks(lehekülje vaatamiseks peate olema Facebookiga sisenenud). Vastavalt aastale ja kuule määratakse, mitmenda kuu päeva kasutaja enda sünnipäevaks määrata saab(kontrollitakse ka liigaasta tingimusi). Vastava javascripti asukoht:
 https://github.com/AndreasGP/valimised/blob/master/valimised/js/DateController.js
 
-_###Andmete surumine_
+###_Andmete surumine_
 Pole veel tehtud/dokumenteeritud
 
 ###Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...)
