@@ -5,7 +5,7 @@ Järgnevalt on ära toodud nimekiri võtetest, mida me kasutanud oleme ja kus ni
 #Võtted
 
 ###Andmete salvestamine andmebaasi
-Andmeid on võimalik salvestada andmebaasi tingimusel, et olete Facebooki kaudu sisse logitud(vt Autentimine). Hetkel on võimalik ainsana andmeid salvestada kasutades kandideerimislehekülge. //TODO 
+Andmeid on võimalik salvestada andmebaasi tingimusel, et olete Facebooki kaudu sisse logitud(vt Autentimine). Hetkel on võimalik ainsana andmeid salvestada kasutades kandideerimislehekülge. Andmed jõuavad ilusti ka andmebaasi, kahjuks pole hetkel ainult võimalust neid veebilehelt pühapäevase(8.03) seisuga veel näha. 
 
 ###Andmebaasi andmete esitamine (sh. JOIN lause)
 Komposiitandmeid kasutatakse näiteks minnes kandidaatide leheküljele nagu näiteks http://morsakabi.planet.ee/valimised/kandidaadid/5. Andmed võetakse andmebaasist üle mitme tabeli kasutades join lauset, mis on realiseeritud failis application/libraries/candidates_factory get funktsioonis:
