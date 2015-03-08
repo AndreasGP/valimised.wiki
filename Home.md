@@ -19,3 +19,4 @@ We work separately whenever we have time and communicate via Skype.
 
 Tasks can be found in the issues section of the repository.
 
+Gradeable functionality details can be found on 'Covered requirements' page.
