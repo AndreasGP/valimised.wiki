@@ -12,7 +12,9 @@ Komposiitandmeid kasutatakse näiteks minnes kandidaatide leheküljele nagu näi
 https://github.com/AndreasGP/valimised/blob/master/valimised/application/libraries/candidate_factory.php
 
 ###Agregeeritud andmete esitamine
-Pole veel tehtud/dokumenteeritud
+Agregeeritud andmeid esitatakse hetkel valimistulemuste lehel, kus häälte arv arvutatakse üle mitme tabeli: 
+http://morsakabi.planet.ee/valimised/tulemused
+Andmed on genereeritud faili application/libraries/candidates_factory meetodis getCandidateVotesJSON: https://github.com/AndreasGP/valimised/blob/master/valimised/application/libraries/vote_factory.php
 
 ###Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 Enda poolt kirjutatud javascripti kasutame kandideerimisleheküljel sünnikuupäeva valikuks(lehekülje vaatamiseks peate olema Facebookiga sisenenud). Vastavalt aastale ja kuule määratakse, mitmenda kuu päeva kasutaja enda sünnipäevaks määrata saab(kontrollitakse ka liigaasta tingimusi). Vastava javascripti asukoht:
