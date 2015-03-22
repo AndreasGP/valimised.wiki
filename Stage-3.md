@@ -18,7 +18,7 @@ https://github.com/AndreasGP/valimised/blob/master/valimised/application/views/t
 https://github.com/AndreasGP/valimised/blob/master/valimised/.htaccess
 
 ###Päringute arvu ja mahu piiramine
-Pole veel tehtud/dokumenteeritud
+Esialgu piirdusime osade lehekülgede andmebaasi päringute salvestamisega. Näiteks minnes kandidaatide mõne piirkonna alamlehele ( http://morsakabi.planet.ee/valimised/kandidaadid/6 ), võib eeldada, et kandidaate reaalsuses eriti ei lisandu ning iga külastussessiooni jaoks pole mõtet uut andmebaasi päringut teha. Kasutasime ära codeigniterisse sisseehitatud funktsionaalsust, mis võimaldab lehekülje dünaamilist sisu serveri poolel ajutiselt salvestada ning liigseid päringuid vältida. Kandidaatide leheküljel on see realiseeritud vastava codeigniter koodijupi abil, mis uuendab sisu iga 10 minuti tagant, mis on leitav näiteks järgnevas controlleris: https://github.com/AndreasGP/valimised/blob/master/valimised/application/controllers/candidates_controller.php
 
 ###Meldimise järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 Minnes suvalisele alamlehele ning seejärel sisse logides, suunatakse kasutaja kõigepealt spetsiaalsele 'loggedin' lehele, mis registreerib sisse logimise ning kui on tegu esmakordse sisenemisega(see osa WIP), palub valida oma valimispiirkonna. Kui valimispiirkond on valitud/ei ole tegu esmase sisenemisega, suunab lehekülg 1 sekundi möödudes kasutaja tagasi sinna lehele, kus ta enne oli.
