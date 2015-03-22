@@ -1,6 +1,6 @@
 
 #HTML, CSS kehtivus
-Erilisi sisulisi struktuuri muudatusi pole, HTML ja CSS ikka kehtivad.
+Erilisi sisulisi struktuurimuudatusi pole, HTML ja CSS ikka kehtivad.
 
 #Tehtud võtted
 ###Andmete surumine
