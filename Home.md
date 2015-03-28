@@ -11,9 +11,9 @@ Tuvastatud isikutel peab olema võimalik...
 
 Lisada end kandidaadina konkreetsesse piirkonda - Done stage 2
 
-Hääletada konkreetse kandidaadi poolt
+Hääletada konkreetse kandidaadi poolt - Done stage 4
 
-Tühistada oma hääl konkreetsele kandidaadile
+Tühistada oma hääl konkreetsele kandidaadile - Done stage 4
 
 Nii tuvastatud kui tuvastamata isikutel peab olema võimalik...
 
