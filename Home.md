@@ -4,6 +4,35 @@ Gradeable functionality details can be found on 'Covered requirements' page.
 
 Explanation of CSS/XHTML validity issues can be found on 'Validity' page.
 
+### Functionality progress
+Tuvastada lahendust kasutada sooviva isiku. - Done stage 2
+
+Tuvastatud isikutel peab olema võimalik...
+
+Lisada end kandidaadina konkreetsesse piirkonda - Done stage 2
+
+Hääletada konkreetse kandidaadi poolt
+
+Tühistada oma hääl konkreetsele kandidaadile
+
+Nii tuvastatud kui tuvastamata isikutel peab olema võimalik...
+
+Kuvada nimekirja kõigist kandidaatidest - Done stage 2
+
+Otsida kandidaati nime ja/või partei ja/või piirkonna järgi - Done stage 4
+
+Jälgida hääletustulemusi reaalajas
+
+Teha hääletustulemuste hulgast statistikat...
+
+Häälte jagunemine kogu riigis
+
+Häälte jagunemine piirkondade lõikes
+
+Häälte jagunemine parteide lõikes
+
+Häälte jagunemine konkreetsete kandidaatide lõikes
+
 ### Used techonologies:
 
 CodeIgniter PHP Framework for back end,
