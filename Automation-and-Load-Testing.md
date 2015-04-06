@@ -1,5 +1,6 @@
 #Automaattestid
 
+//Neljapäevaks
 
 
 #Jõudlustestid
