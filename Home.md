@@ -1,9 +1,5 @@
 # Welcome to the valimised wiki!
 
-Gradeable functionality details can be found on 'Covered requirements' page.
-
-Explanation of CSS/XHTML validity issues can be found on 'Validity' page.
-
 ### Functionality progress
 Tuvastada lahendust kasutada sooviva isiku. - Done stage 2
 
