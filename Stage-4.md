@@ -1,4 +1,4 @@
-Neljandaks etapiks saime valmis kõik põhilise funktsionaalsuse. Täpsemalt said lisatud järgnev:
+Neljandaks etapiks saime valmis kõige vajaliku funktsionaalsuse(https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt9). Täpsemalt sai lisatud järgnev:
 
 - Esmakordsel sisselogimisel lastakse kasutajal valida oma valimispiirkond enne ümbersuunamist.
 
