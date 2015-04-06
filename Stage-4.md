@@ -20,4 +20,4 @@ Vaatasime kõigi lehtede CSS ja HTML kehtivuse üle, jätkuvalt on vead ainult t
 
 ###Punktilisest funktsionaalsusest tegime ümber ühenduseta kasutatavuse:
 
-Minnes kandideerimislehele ja võttes interneti ära, saab kasutaja ikka kandideerida. Ta sisestatu salvestatakse cookiena ning ühenduse taastamisel esitatakse kandidatuur ära. 
+Minnes kandideerimislehele ja võttes interneti ära, saab kasutaja ikka kandideerida, eeldusel et ta on kandideerimislehte enne külastanud. Ilma netita eelnevalt sisselogitud kasutaja saab minna kandideerimislehele, väljad ära täita ja vajutada 'Esita'. Ta sisestatu salvestatakse cookiena ning ühenduse taastamisel esitatakse kandidatuur ka ära(ilma, et kasutaja ise enam midagi tegema peaks).
