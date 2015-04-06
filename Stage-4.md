@@ -1,0 +1,19 @@
+Neljandaks etapiks saime valmis kõik põhilise funktsionaalsuse. Täpsemalt said lisatud järgnev:
+
+- Esmakordsel sisselogimisel lastakse kasutajal valida oma valimispiirkond enne ümbersuunamist.
+
+- Kandideerimisel täidetakse kasutaja nime ja piirkonna väljad automaatselt ning neid muuta ei saa.
+
+- Kasutajad saavad hääletada minnes hääletamislehele. Samuti saab oma häält muuta ja tühistada, mõlema jaoks on ka vastavad teated.
+
+- Sisselogimata hääletamisele ligi ei saa.
+
+- Valimistulemused neljas kategoorias: üle riigi erakonna kohta, üle riigi kandidaadi kohta, erakonna siseselt kandidaadi kohta, piirkonnas erakonna kohta, piirkonnas kandidaadi kohta.
+
+- Kandidaate saab otsida kasutades piirkonna alamlehti.
+
+
+
+Punktilisest funktsionaalsusest tegime ümber ühenduseta kasutatavuse:
+
+Minnes kandideerimislehele ja võttes interneti ära, saab kasutaja ikka kandideerida. Ta sisestatu salvestatakse cookiena ning ühenduse taastamisel esitatakse kandidatuur ära. 
