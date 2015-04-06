@@ -21,17 +21,17 @@ Kuvada nimekirja kõigist kandidaatidest - Done stage 2
 
 Otsida kandidaati nime ja/või partei ja/või piirkonna järgi - Done stage 4
 
-Jälgida hääletustulemusi reaalajas
+Jälgida hääletustulemusi reaalajas - Done stage 4
 
 Teha hääletustulemuste hulgast statistikat...
 
-Häälte jagunemine kogu riigis
+Häälte jagunemine kogu riigis - Done stage 4
 
-Häälte jagunemine piirkondade lõikes
+Häälte jagunemine piirkondade lõikes - Done stage 4
 
-Häälte jagunemine parteide lõikes
+Häälte jagunemine parteide lõikes - Done stage 4
 
-Häälte jagunemine konkreetsete kandidaatide lõikes
+Häälte jagunemine konkreetsete kandidaatide lõikes - Done stage 4
 
 ### Used techonologies:
 
