@@ -1,4 +1,4 @@
-Neljandaks etapiks saime valmis kõige vajaliku funktsionaalsuse(https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt9). Täpsemalt sai lisatud järgnev:
+###Neljandaks etapiks saime valmis kõige vajaliku funktsionaalsuse(https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt9). Täpsemalt sai lisatud järgnev:
 
 - Esmakordsel sisselogimisel lastakse kasutajal valida oma valimispiirkond enne ümbersuunamist.
 
@@ -12,8 +12,12 @@ Neljandaks etapiks saime valmis kõige vajaliku funktsionaalsuse(https://courses
 
 - Kandidaate saab otsida kasutades piirkonna alamlehti.
 
+###Kehtivus
+Vaatasime kõigi lehtede CSS ja HTML kehtivuse üle, jätkuvalt on vead ainult tingitud bootstrapi, angularJSi ja W3C vahelistest erimeelsustest, enda poolt ühtegi viga pole.
 
 
-Punktilisest funktsionaalsusest tegime ümber ühenduseta kasutatavuse:
+
+
+###Punktilisest funktsionaalsusest tegime ümber ühenduseta kasutatavuse:
 
 Minnes kandideerimislehele ja võttes interneti ära, saab kasutaja ikka kandideerida. Ta sisestatu salvestatakse cookiena ning ühenduse taastamisel esitatakse kandidatuur ära. 
