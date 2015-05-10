@@ -2,6 +2,7 @@
 
 Tegime 4 automaattesti kasutades Selenium IDEd, mis testivad meie süsteemi põhilist funktsionaalsust. Raport genereeritakse Seleniumi aknas: http://puu.sh/hItsD/ef608f48a2.png
 
+Testide käivitamisfailid: http://puu.sh/hItHB/28fc900d5b.zip
 
 Esimene alustab kandideerimise leheküljelt väljalogitult. Kõige pealt kontrollitakse, et sisu ei oleks nähtav sisselogimata kasutajatele. Seejärel kontrollitakse sisselogimise funktsionaalsust ning peale seda tagasi kandideerimise lehele ümbersuunamist.
 
