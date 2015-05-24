@@ -33,7 +33,15 @@ Meie projekt toetab kõike:
 
 #POST, GET, PUT jne korrektne kasutamine(1p)
 
-#URI-de korrektne kasutamine(1p)
+Kasutasime kolme erinevat tüüpi käsku:
+
+GET andmete fetchimiseks
+
+POST andmete saatmiseks
+
+ja DELETE andmete kustutamiseks.
+
+
 
 #Javascriptita funktsionaalsus(1p)
 
