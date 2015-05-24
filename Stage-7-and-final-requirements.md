@@ -1,10 +1,11 @@
-#Funktsionaalsus
+#Üldine
+
+Lisasime kandidaatide leheküljele otsingu, et oleks täidetud piirkonna järgi otsingu funktsionaalsuse tingimus.
+
+#Rakenduse funktsionaalsus
 
 Lähtusime kursuse lehel püstitatud e-valimiste funktsionaalsusnõuetest: https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt9
-
-
-Loodav lahendus peab võimaldama:
-
+Meie projekt toetab kõike:
     Tuvastada lahendust kasutada sooviva isiku.
     Tuvastatud isikutel peab olema võimalik...
         Lisada end kandidaadina konkreetsesse piirkonda
