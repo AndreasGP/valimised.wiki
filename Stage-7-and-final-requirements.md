@@ -2,7 +2,7 @@
 
 Lisasime kandidaatide leheküljele otsingu, et oleks täidetud piirkonna järgi otsingu funktsionaalsuse tingimus.
 
-#Rakenduse funktsionaalsus
+#Rakenduse funktsionaalsus(5p)
 
 Lähtusime kursuse lehel püstitatud e-valimiste funktsionaalsusnõuetest: 
 
@@ -24,3 +24,17 @@ Meie projekt toetab kõike:
             Häälte jagunemine piirkondade lõikes
             Häälte jagunemine parteide lõikes
             Häälte jagunemine konkreetsete kandidaatide lõikes
+
+#Veebilehitsetajate tugi(2p)
+
+#Aknasuuruste tugi(2p)
+
+#Edasi-tagasi nuppude tugi(2p)
+
+#POST, GET, PUT jne korrektne kasutamine(1p)
+
+#URI-de korrektne kasutamine(1p)
+
+#Javascriptita funktsionaalsus(1p)
+
+See nõue on tobe ja seda me ei teinud. See ülesanne on tunduvalt mahukam kui 1 punkt väärt on.
