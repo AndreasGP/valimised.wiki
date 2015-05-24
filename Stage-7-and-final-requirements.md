@@ -4,8 +4,12 @@ Lisasime kandidaatide leheküljele otsingu, et oleks täidetud piirkonna järgi 
 
 #Rakenduse funktsionaalsus
 
-Lähtusime kursuse lehel püstitatud e-valimiste funktsionaalsusnõuetest: https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt9
+Lähtusime kursuse lehel püstitatud e-valimiste funktsionaalsusnõuetest: 
+
+https://courses.cs.ut.ee/2015/vl/spring/Main/Projekt9
+
 Meie projekt toetab kõike:
+
     Tuvastada lahendust kasutada sooviva isiku.
     Tuvastatud isikutel peab olema võimalik...
         Lisada end kandidaadina konkreetsesse piirkonda
