@@ -41,7 +41,21 @@ POST andmete saatmiseks
 
 ja DELETE andmete kustutamiseks.
 
+Täpsemalt:
 
+    Kandideerimine - POST https://github.com/AndreasGP/valimised/blob/master/valimised/js/ApplyCtrl.js rida ~70
+
+    Kandidaatide nimekirja vaatamine - GET https://github.com/AndreasGP/valimised/blob/master/valimised/js/CandidatesCtrl.js rida ~4
+
+    Kandidaatide otsimine - GET https://github.com/AndreasGP/valimised/blob/master/valimised/js/CandidateAreaCtrl.js rida ~20
+
+    Tulemuste vaatamine - GET https://github.com/AndreasGP/valimised/blob/master/valimised/js/ResultsCtrl.js
+
+    Hääletamisel kandidaatide nimekirja koostamine - GET https://github.com/AndreasGP/valimised/blob/master/valimised/js/VotingCtrl.js rida ~6
+
+    Hääletamisel hääle edastamine - POST https://github.com/AndreasGP/valimised/blob/master/valimised/js/VotingCtrl.js rida ~21
+
+   Hääletamisel hääle tühistamine - DELETE https://github.com/AndreasGP/valimised/blob/master/valimised/js/VotingCtrl.js rida ~33
 
 #Javascriptita funktsionaalsus(1p)
 
