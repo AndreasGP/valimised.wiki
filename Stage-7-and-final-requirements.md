@@ -57,6 +57,11 @@ Täpsemalt:
 
    Hääletamisel hääle tühistamine - DELETE https://github.com/AndreasGP/valimised/blob/master/valimised/js/VotingCtrl.js rida ~33
 
+#URIde korrektne kasutamine(1p)
+
+Üritasime hoida URIde kasutust võimalikult loogilisena. Järele vaadates võiks mõned natuke ümber nimetada, et nende stiil oleks ühtlasem.
+
+Kõige lihtsam viis ülevaate saamiseks on routes.php fail, mis ühendab URIsid back end controlleritega: https://github.com/AndreasGP/valimised/blob/master/valimised/application/config/routes.php
 #Javascriptita funktsionaalsus(1p)
 
 See nõue on tobe ja seda me ei teinud. See ülesanne on tunduvalt mahukam kui 1 punkt väärt on.
